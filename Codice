@@ -1,0 +1,15 @@
+"""
+Nome: CazzoSommi.py
+Autore: Cristian Sgroi
+Ultima modifica: Giovedì 07/08/2025
+
+Funzione: Somma due numeri dati utilizzando un tono arrogante e irrispettoso.
+"""
+print("")
+primo=float(input("Inserisci un cazzo di numero faccia di culo: "))
+print("Sei proprio un coglione hai inserito ",primo,". Dai cazzo premi invio")
+input("")
+secondo=float(input("E mo veloce inseriscine un altro che mi sono rotto i coglioni: "))
+print("ahahah hai inserito ",secondo,"che scelta di merda.","Stai aspettando di diventare intelligente? Premi invio daii !")
+input("")
+print("wow se li sommi viene ",primo + secondo,"Sei un coglione...")
